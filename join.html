@@ -38,7 +38,7 @@ const raw = new URLSearchParams(location.hash.slice(1)).get('code') || '';
 const code = raw.replace(/[\s-]/g, '').toUpperCase();
 if (/^[23456789ABCDEFGHJKMNPQRSTUVWXYZ]{12}$/.test(code)) {
   for (const el of document.querySelectorAll('[data-code]')) el.textContent = code.match(/.{4}/g).join('-');
-  for (const el of document.querySelectorAll('[data-preview]')) el.href = "exp://u.expo.dev/cd28fbab-f5e3-490d-8869-6c8441fad5e7/group/7aa4c4d3-741b-46fa-b81f-8c255efcb077" + '/--/join?code=' + code;
+  for (const el of document.querySelectorAll('[data-preview]')) el.href = "exp://u.expo.dev/cd28fbab-f5e3-490d-8869-6c8441fad5e7/group/b4146c69-4e72-43d5-aae2-aa3c1013abb2" + '/--/join?code=' + code;
   for (const el of document.querySelectorAll('[data-app]')) el.href = 'emma://join?code=' + code;
   for (const el of document.querySelectorAll('[data-invalid]')) el.hidden = true;
   for (const el of document.querySelectorAll('[data-valid]')) el.hidden = false;
