@@ -21,17 +21,17 @@ li{margin:4px 0}.card{background:#fff;border-radius:12px;padding:20px;margin:16p
 <div class="card">
 <p data-invalid>Check your invitation link or ask your building manager for a new one.</p>
 <div hidden data-valid><h2>Invitation code</h2><p><strong dir="ltr" data-code></strong></p>
-<a class="open" data-preview>Open in Expo Go</a><p><a data-app>Open installed EMMA app</a></p></div>
-<p>New here? Install Expo Go from the <a href="https://apps.apple.com/app/expo-go/id982107779">App Store</a> or <a href="https://play.google.com/store/apps/details?id=host.exp.exponent">Google Play</a>.
-Return here and open the preview. Check your apartment and sign in with your email.
+<a class="open" data-app>Open in the EMMA app</a><p><a data-preview>Open in Expo Go</a></p></div>
+<p>New here? On iPhone, install EMMA from the <a href="https://apps.apple.com/il/app/id6852824426">App Store</a>. On Android, install Expo Go from the <a href="https://play.google.com/store/apps/details?id=host.exp.exponent">Google Play</a>.
+Return here and open your invitation. Check your apartment and sign in with your email.
 If the link doesn’t open, enter the code on the sign-in screen.</p></div>
 <section dir="rtl" lang="he"><h1>הצטרפות לבניין דרך EMMA</h1>
 <div class="card">
 <p data-invalid>בדקו את הקישור להזמנה או בקשו הזמנה חדשה מהנהלת הבניין.</p>
 <div hidden data-valid><h2>קוד ההזמנה</h2><p><strong dir="ltr" data-code></strong></p>
-<a class="open" data-preview>פתיחה ב־Expo Go</a><p><a data-app>פתיחה באפליקציית EMMA המותקנת</a></p></div>
-<p>עדיין אין לכם את האפליקציה? התקינו את Expo Go דרך <a href="https://apps.apple.com/app/expo-go/id982107779">App Store</a> או <a href="https://play.google.com/store/apps/details?id=host.exp.exponent">Google Play</a>.
-חזרו לכאן ופתחו את גרסת התצוגה המקדימה. בדקו את פרטי הדירה והתחברו עם כתובת האימייל שלכם.
+<a class="open" data-app>פתיחה באפליקציית EMMA</a><p><a data-preview>פתיחה ב־Expo Go</a></p></div>
+<p>עדיין אין לכם את האפליקציה? באייפון התקינו את EMMA מ-<a href="https://apps.apple.com/il/app/id6852824426">App Store</a>. באנדרואיד התקינו את Expo Go מ-<a href="https://play.google.com/store/apps/details?id=host.exp.exponent">Google Play</a>.
+חזרו לכאן ופתחו את ההזמנה. בדקו את פרטי הדירה והתחברו עם כתובת האימייל שלכם.
 אם הקישור לא נפתח, הזינו את הקוד במסך הכניסה.</p></div></section>
 <script>
 const raw = new URLSearchParams(location.hash.slice(1)).get('code') || '';
@@ -44,7 +44,7 @@ if (/^[23456789ABCDEFGHJKMNPQRSTUVWXYZ]{12}$/.test(code)) {
   for (const el of document.querySelectorAll('[data-valid]')) el.hidden = false;
 }
 </script>
-<footer>© 2026 Guy Shtiler</footer>
+<footer>© 2027 Guy Shtiler</footer>
 </main>
 </body>
 </html>
